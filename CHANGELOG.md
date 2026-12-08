@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the docker-engine cookbook.
 
+## [1.0.1](https://github.com/sous-chefs/docker-engine/compare/v1.0.0...v1.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([71e9604](https://github.com/sous-chefs/docker-engine/commit/71e9604ff4cc8cb26e0df16ba47063435403d2ee))
+
 ## [1.0.0](https://github.com/sous-chefs/docker-engine/compare/v0.2.19...v1.0.0) (2026-04-22)
 
 ### ⚠ BREAKING CHANGES
